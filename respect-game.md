@@ -7,7 +7,7 @@
   * "What is your solution for problem X?"
   * "What did you build over last week?"
 * `breakout_session_length` - pre-agreed amount of time given for the breakout-group session;
-* `level_to_respect` - formula for converting Level earned in Respect Game session to Respect points. E.g. (fibonnaci sequence starting with 5): 
+* `level_to_respect` - formula for converting Level earned in Respect Game session to [Respect](./respect.md) points. E.g. (fibonnaci sequence starting with 5): 
   * Level 6: 55 Respect
   * Level 5: 34 Respect
   * Level 4: 21 Respect
@@ -24,5 +24,5 @@
 3. Participants signal results from their break-out groups;
 
 ## After Respect Game session
-Points (*Respect*) are issued to each participant based on their earned Level in their breakout group, according to `level_to_respect` formula;
+Points (*[Respect](./respect.md)*) are issued to each participant based on their earned Level in their breakout group, according to `level_to_respect` formula;
 

@@ -50,14 +50,13 @@ Daniel Kahneman, in his book ["Thinking Fast, Slow"](https://en.wikipedia.org/wi
 "Thinking fast, slow" might be an alternative conceptualization of the same truth about intelligence and decision-making as [legislative branch resembles system 2, while executive branch resembles system 1](https://www.notion.so/Review-comments-and-improve-v1-of-Governance-Integration-Strategy-Democratic-Fund-Distribution-Thro-1af074f5adac803bafdddaf8438ed68b?d=1b3074f5adac803bb17e001c8e2be6ec&source=copy_link#1af074f5adac804baa78dd0624e3b72d).
 
 ## Example
-<!-- TODO: link to docs here -->
-[Optimism Fractal](../fractals/optimism-fractal/):
-* [Consensus process]() (legislative process) - uses existing [respect](./respect.md) distribution to create councils which pass proposals within [snapshot](snapshot.box);
-* [Executive process]()  takes care of implementing those proposals onchain and performing other routine tasks like Respect distribution;
-* [Respect game](./respect-game.md) (judicial process) - evaluates everyone's contributions on weekly basis minting more Respect for individuals contributing more value, thus regulating amount of power each individual has in legislative as well as in executive processes;
+[Optimism Fractal](https://optimismfractal.com/):
+* [Consensus process](https://github.com/sim31/frapps/blob/main/fractals/optimism-fractal/of-intent-5.md#5-consensus-process) (legislative process) - uses existing [respect](./respect.md) distribution to create councils which pass proposals within [snapshot](snapshot.box);
+* [Executive process](https://github.com/sim31/frapps/blob/main/fractals/optimism-fractal/of-intent-5.md#7-executive-contract)  takes care of implementing those proposals onchain and performing other routine tasks like Respect distribution;
+* [Respect game](https://github.com/sim31/frapps/blob/main/fractals/optimism-fractal/of-intent-5.md#2-respect-game) (judicial process) - evaluates everyone's contributions on weekly basis minting more Respect for individuals contributing more value, thus regulating amount of power each individual has in legislative as well as in executive processes;
 
 ## Sources
-* Contributions to [Optimism Fractal](../fractals/optimism-fractal/):
+* Contributions to [Optimism Fractal](https://optimismfractal.com/):
     * [Post on "Universality of tripartite governance"](https://www.notion.so/edencreators/Review-comments-and-improve-v1-of-Governance-Integration-Strategy-Democratic-Fund-Distribution-Thro-1af074f5adac803bafdddaf8438ed68b) identified universal applicability of this model in decision-making systems ([original post](https://adaptable-oxygen-176.notion.site/Universality-of-tripartite-governance-model-44eaa9551e4b453289ca8b3757e9da55?pvs=74), [exported pdf](./resources/Universality_of_tripartite_governance_model.pdf)); 
     * [Research into democratic fund distribution system using Respect Game](https://www.notion.so/edencreators/Review-comments-and-improve-v1-of-Governance-Integration-Strategy-Democratic-Fund-Distribution-Thro-1af074f5adac803bafdddaf8438ed68b) described, for the first time, how this model applied to fractals;
         * Comments ([1](https://www.notion.so/Review-comments-and-improve-v1-of-Governance-Integration-Strategy-Democratic-Fund-Distribution-Thro-1af074f5adac803bafdddaf8438ed68b?d=1b3074f5adac8061b4d2001c01a66723&source=copy_link#1b0074f5adac809984aef57cc615e0df), [2](https://www.notion.so/Review-comments-and-improve-v1-of-Governance-Integration-Strategy-Democratic-Fund-Distribution-Thro-1af074f5adac803bafdddaf8438ed68b?d=1b3074f5adac803bb17e001c8e2be6ec&source=copy_link#1af074f5adac804baa78dd0624e3b72d)) identified additional aspects of the model;
